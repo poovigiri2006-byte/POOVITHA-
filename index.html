@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poovitha | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b0b14;
+    color: white;
+}
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #11111f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #292344;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #b68cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b68cff;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle, #292044, #0b0b14 70%);
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #b68cff;
+}
+
+.hero p {
+    color: #c6c3d4;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 30px;
+    background: #8954d8;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #aa83f0;
+    transform: translateY(-4px);
+}
+
+.heading {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 40px;
+    color: #bd99ff;
+}
+
+.card {
+    background: #171625;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #33284c;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #a77af5;
+}
+
+.card h3 {
+    color: #c4a1ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #d0cede;
+    line-height: 1.8;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: #211b34;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #40315d;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #49316d;
+    transform: scale(1.04);
+}
+
+.skill h3 {
+    color: #d1b6ff;
+}
+
+.education {
+    border-left: 4px solid #a77af5;
+    padding-left: 25px;
+}
+
+.contact-box {
+    text-align: center;
+    line-height: 2.5;
+}
+
+.contact-box a {
+    color: #c5a2ff;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #11111f;
+    color: #aaa;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Poovitha.</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#technical">Technical</a>
+        <a href="#programming">Programming</a>
+        <a href="#soft">Soft Skills</a>
+        <a href="#knowledge">Knowledge</a>
+        <a href="#languages">Languages</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- INTRODUCTION -->
+
+<div class="hero">
+    <div>
+        <p>WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Poovitha A</span></h1>
+        <p>Computer Science</p>
+        <p>Learning Today, Building Tomorrow.</p>
+        <a href="#about" class="btn">Explore My Profile</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2 class="heading">About Me</h2>
+
+    <div class="card">
+        <h3>Who Am I?</h3>
+        <p>
+            Hello! My name is Poovitha A.
+            I am interested in Computer Science
+            and technology. I enjoy learning
+            new technical skills and improving
+            my programming knowledge.
+            My goal is to develop my knowledge
+            and become a skilled IT professional.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+    <h2 class="heading">Education</h2>
+
+    <div class="card education">
+        <h3>B.Sc Computer Science</h3>
+        <p>Status: Completed</p>
+        <p>Percentage: 85%</p>
+    </div>
+
+    <div class="card education">
+        <h3>M.Sc Computer Science</h3>
+        <p>Status: Currently Pursuing</p>
+    </div>
+</section>
+
+<!-- TECHNICAL SKILLS -->
+
+<section id="technical">
+    <h2 class="heading">Technical Skills</h2>
+
+    <div class="grid">
+        <div class="skill"><h3>HTML</h3></div>
+        <div class="skill"><h3>CSS</h3></div>
+        <div class="skill"><h3>C Programming</h3></div>
+        <div class="skill"><h3>Python</h3></div>
+        <div class="skill"><h3>Java</h3></div>
+    </div>
+</section>
+
+<!-- PROGRAMMING -->
+
+<section id="programming">
+    <h2 class="heading">Programming Skills</h2>
+
+    <div class="grid">
+        <div class="skill"><h3>C Programming</h3></div>
+        <div class="skill"><h3>Python Programming</h3></div>
+        <div class="skill"><h3>Java Programming</h3></div>
+        <div class="skill"><h3>Web Development</h3></div>
+    </div>
+</section>
+
+<!-- SOFT SKILLS -->
+
+<section id="soft">
+    <h2 class="heading">Soft Skills</h2>
+
+    <div class="grid">
+        <div class="skill"><h3>Communication</h3></div>
+        <div class="skill"><h3>Teamwork</h3></div>
+        <div class="skill"><h3>Problem Solving</h3></div>
+        <div class="skill"><h3>Time Management</h3></div>
+        <div class="skill"><h3>Quick Learning</h3></div>
+    </div>
+</section>
+
+<!-- EDUCATION KNOWLEDGE -->
+
+<section id="knowledge">
+    <h2 class="heading">Technical Knowledge</h2>
+
+    <div class="grid">
+        <div class="skill"><h3>Computer Fundamentals</h3></div>
+        <div class="skill"><h3>Database Management</h3></div>
+        <div class="skill"><h3>Web Technologies</h3></div>
+        <div class="skill"><h3>Programming Concepts</h3></div>
+    </div>
+</section>
+
+<!-- LANGUAGES -->
+
+<section id="languages">
+    <h2 class="heading">Languages Known</h2>
+
+    <div class="grid">
+        <div class="skill"><h3>Tamil</h3></div>
+        <div class="skill"><h3>English</h3></div>
+    </div>
+</section>
+
+<!-- CAREER OBJECTIVE -->
+
+<section id="objective">
+    <h2 class="heading">Career Objective</h2>
+
+    <div class="card">
+        <p>
+            To become a skilled IT professional
+            and improve my technical knowledge
+            through continuous learning and
+            practical experience.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+    <h2 class="heading">Contact Me</h2>
+
+    <div class="card contact-box">
+        <h3>Let's Connect!</h3>
+
+        <p>
+            Email:
+            <a href="mailto:poovigiri2006@gmail.com">
+                poovigiri2006@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Mobile:
+            <a href="tel:9345175452">
+                9345175452
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Poovitha A | Personal Portfolio</p>
+    <p>Designed with ❤️</p>
+</footer>
+
+<script>
+window.addEventListener("scroll", function() {
+    document.querySelectorAll(".card, .skill")
+    .forEach(function(item) {
+        const position = item.getBoundingClientRect().top;
+
+        if(position < window.innerHeight - 50) {
+            item.style.opacity = "1";
+        }
+    });
+});
+</script>
+
+</body>
+</html>
